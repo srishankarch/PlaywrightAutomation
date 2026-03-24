@@ -1,0 +1,2 @@
+User is already logged in or else, unable to login with the given user : mohanty.sayanka@gmail.com.devai
+element : locator('//div[@class = "slds-icon-waffle"]') is not visible

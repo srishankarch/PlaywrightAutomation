@@ -1,0 +1,2 @@
+element : locator('//ul[contains(@class, \'tabBarItems\')]/button[contains(@title, \'Close\')][1]') is not visible
+No Subtabs open
